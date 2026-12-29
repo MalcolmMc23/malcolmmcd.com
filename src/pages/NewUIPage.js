@@ -132,7 +132,7 @@ function NewUIPage() {
                         </div>
                         <div style={{ marginBottom: '8px' }}>
                             <a
-                                href="https://www.instagram.com/kupid.live/"
+                                href="https://www.instagram.com/dormparty.live/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 style={{
@@ -142,7 +142,7 @@ function NewUIPage() {
                                     fontFamily: 'Arial, sans-serif',
                                 }}
                             >
-                                https://www.instagram.com/kupid.live/
+                                https://www.instagram.com/dormparty.live/
                             </a>
                             <span style={{ color: '#000000', fontSize: '13px', fontFamily: 'Arial, sans-serif', marginLeft: '8px' }}>
                                 (+41 mil views)
