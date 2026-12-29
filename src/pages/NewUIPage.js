@@ -271,6 +271,19 @@ function NewUIPage() {
                 >
                     malcolm.e.mcdonald@gmail.com
                 </a>
+                <div style={{ marginTop: '12px' }}>
+                    <a
+                        href="mailto:malcolm@trylatent.co"
+                        style={{
+                            color: '#0000EE',
+                            textDecoration: 'underline',
+                            fontSize: '13px',
+                            fontFamily: 'Arial, sans-serif',
+                        }}
+                    >
+                        malcolm@trylatent.co
+                    </a>
+                </div>
             </div>
             <div style={{
                 height: '100vh',
