@@ -68,6 +68,21 @@ function NewUIPage() {
                     </div>
                     <div style={{ marginBottom: '12px' }}>
                         <a
+                            href="https://github.com/MalcolmMc23"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{
+                                color: '#0000EE',
+                                textDecoration: 'underline',
+                                fontSize: '13px',
+                                fontFamily: 'Arial, sans-serif',
+                            }}
+                        >
+                            https://github.com/MalcolmMc23
+                        </a>
+                    </div>
+                    <div style={{ marginBottom: '12px' }}>
+                        <a
                             href="https://www.linkedin.com/in/malcolm-mcd/"
                             target="_blank"
                             rel="noopener noreferrer"
@@ -96,7 +111,7 @@ function NewUIPage() {
                             https://www.youtube.com/@MalcolmMcD
                         </a>
                         <span style={{ color: '#000000', fontSize: '13px', fontFamily: 'Arial, sans-serif', marginLeft: '8px' }}>
-                            (just wait)
+                            (my thoughts)
                         </span>
                     </div>
                 </div>
@@ -111,6 +126,24 @@ function NewUIPage() {
                     }}>
                         things ive done
                     </h2>
+                    <div style={{ marginBottom: '12px' }}>
+                        <a
+                            href="https://trylatent.co/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            style={{
+                                color: '#0000EE',
+                                textDecoration: 'underline',
+                                fontSize: '13px',
+                                fontFamily: 'Arial, sans-serif',
+                            }}
+                        >
+                            https://trylatent.co/
+                        </a>
+                        <span style={{ color: '#000000', fontSize: '13px', fontFamily: 'Arial, sans-serif', marginLeft: '8px' }}>
+                            (500K users)
+                        </span>
+                    </div>
                     <div style={{ marginBottom: '20px', paddingLeft: '20px' }}>
                         <div style={{ marginBottom: '8px' }}>
                             <a
@@ -164,7 +197,7 @@ function NewUIPage() {
                             https://www.tryacneai.com/
                         </a>
                         <span style={{ color: '#000000', fontSize: '13px', fontFamily: 'Arial, sans-serif', marginLeft: '8px' }}>
-                            (+9K downloads)
+                            (10K+ downloads)
                         </span>
                     </div>
                     <div style={{ marginBottom: '12px' }}>
@@ -213,21 +246,6 @@ function NewUIPage() {
                             }}
                         >
                             https://www.layouts.md/
-                        </a>
-                    </div>
-                    <div style={{ marginBottom: '12px' }}>
-                        <a
-                            href="https://altopages.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            style={{
-                                color: '#0000EE',
-                                textDecoration: 'underline',
-                                fontSize: '13px',
-                                fontFamily: 'Arial, sans-serif',
-                            }}
-                        >
-                            https://altopages.com/
                         </a>
                     </div>
                 </div>
